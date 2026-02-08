@@ -39,7 +39,5 @@ https://sleepychat.org/dashboard
 
 # Once you have it positioned on the screen wherever that you want it displayed, You can lock the overlay  by pressing the "L" button and then add click through so your mouse cant click into it by clicking "C"  - Setting a chat focus hotkey allows you to toggle click through mode which will allow you to send chat messages through sleepy chat.
 
-<img width="697" height="781" alt="image" src="https://github.com/user-attachments/assets/43cdc81a-e77b-4999-85e5-6f9a47b61c44" />
-
-
+<img width="697" height="781" alt="image" src="https://github.com/user-attachments/assets/7e00996b-578b-44e7-9214-ce0d1c011719" />
 
