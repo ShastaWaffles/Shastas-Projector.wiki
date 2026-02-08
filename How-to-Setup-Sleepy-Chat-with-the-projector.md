@@ -1,6 +1,7 @@
 ### First download the projector:
 - [Download for Windows](https://github.com/ShastaWaffles/Shastas-Projector/releases/download/v1.0.0/ShastasProjector-v1.0.0-WINDOWS.zip)
-- Mac OS _(coming soon)_
+
+- [Download for Mac OS](https://github.com/ShastaWaffles/Shastas-Projector/releases/download/v1.0.0-macOS/ShastasProjectorV1.0.0-macOS.zip)
 
 Then go to your Sleepy Chat dashboard:
 https://sleepychat.org/dashboard
